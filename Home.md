@@ -1,6 +1,6 @@
 # CRYPTOPHASIA Wiki
 
-![CRYPTOPHASIA](212121.png)
+![CRYPTOPHASIA](../212121.png)
 
 This is the documentation for the CRYPTOPHASIA project.  
 Це документація для проекту CRYPTOPHASIA.
