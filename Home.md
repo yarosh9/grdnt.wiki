@@ -1,4 +1,4 @@
-# CRYPTOPHASIA Wiki
+# CRYPT&#9737;PHASIA Wiki
 
 ![212121](https://github.com/user-attachments/assets/fa78bf7e-c496-417c-a678-d3adfaf9f1e9)
 
