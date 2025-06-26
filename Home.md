@@ -8,7 +8,7 @@ This is the documentation for the CRYPTOPHASIA project.
 Please select your language / Будь ласка, оберіть вашу мову:
 
 * [English Documentation](Getting-Started)
-* [Українська Документація](Початок-роботи_uk)
+* [Українська Документація](Getting-Started_uk)
 
 ---
 
