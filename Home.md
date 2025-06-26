@@ -1,6 +1,6 @@
 # CRYPTOPHASIA Wiki
 
-This is the documentation for the CRYPTOPHASIA project.
+This is the documentation for the CRYPTOPHASIA project.  
 Це документація для проекту CRYPTOPHASIA.
 
 ---
