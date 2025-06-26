@@ -1,6 +1,6 @@
 # CRYPTOPHASIA Wiki
 
-![CRYPTOPHASIA](./212121.png)
+![212121](https://github.com/user-attachments/assets/fa78bf7e-c496-417c-a678-d3adfaf9f1e9)
 
 This is the documentation for the CRYPTOPHASIA project.  
 Це документація для проекту CRYPTOPHASIA.
