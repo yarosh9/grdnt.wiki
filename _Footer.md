@@ -1,2 +1,2 @@
-[CRYPTOPHASIA.](https://yarosh9.github.io/grdnt/allgr.html) There are [simple SVG-gradients](https://github.com/yarosh9/svg-gradients) hosted on GitHub. yarosh9 [CC BY 4.0](https://raw.githubusercontent.com/yarosh9/grdnt/refs/heads/master/LICENSE) | Всі права захищено.
+© Igor V. Yaroshenko. Цей твір доступний за ліцензією Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
  # 2025
