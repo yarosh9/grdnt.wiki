@@ -53,4 +53,4 @@ Flyers, postcards, booklet should always contain **hints** for the **cipher-key*
 
 ## sales
 
-Works can be sold both in printed and digital versions. All options are prepared by the curator representing the author (agent, gallerist).
+Works can be sold both in printed and digital versions. All options are prepared by the curator(agent, gallerist) representing the author (agent, gallerist).
