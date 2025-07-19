@@ -70,4 +70,3 @@
 Роботи можуть продаватися як у роздрукованому варіанті, так і в цифровому вигляді. Усі варіанти готує куратор, який представляє автора (агент, галерист).
 
 
-**© 2022 Igor V. Yaroshenko.** Цей твір доступний за ліцензією Creative Commons Attribution 4.0 International (CC BY 4.0): [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)
