@@ -16,7 +16,7 @@ Igor V. Yaroshenko
 
 We have already merged with the digital. In Tibetan metaphysics, a person has three bodies: mental, energetic, and physical. Today, we should recognize that each of us has a **DIGITAL BODY** — a phone number, bank card, various ID codes, a home address on Google Maps, traces in social networks, online purchases, even a personal photograph — these are pixels assembled by code. All this data is described in metadata, which in itself transforms into a tool and sometimes into art. The era of metamodernism. We move through digital tunnels, leaping over piles of rudimentary code; we perceive monitor glitches as brushstrokes on a canvas; we search for lost files in the depths of the web, and they immediately turn into new, digital antiques. Under the sophisticated pressure of mass media, corporations absorb our metadata, transforming it into new, imposed habits. Our Personas no longer reflect our Self, and it retreats further and further from them into its own Shadow. Such is the price of total control. But this state of affairs will not be eternal; humanity is already looking for a way out of this situation. And creative people, as always, are the first on these barricades. It doesn't matter what you work with — paints, sound, texts, code. Today, the personal narrative withers, and in its place, a new one emerges — how what you do will change the reality around you.
 
-### works
+## works
 
 All works are created in **SVG vector format**. A vector file has no physical dimensions; it's printed at the required size without losing quality.
 
@@ -32,13 +32,13 @@ A vector format work must be prepared to a specific print size and converted to 
 > [!WARNING]
 > The order of the works (in cases) is **IMPORTANT**, as each gradient is a letter in a word, and this order is necessary for deciphering.
 
-### cases
+## cases
 
 - Cases are never deciphered for the viewer, but they should know that it's a message with a specific meaning.    
 - Cases can be prepared by arrangement on specific themes.    
 - As an addition, if technically feasible, a case can be animated and displayed in a hall on a monitor or monitors.
 
-### events
+## events
 
 Project promotion should ideally target the following places and people.
 
@@ -47,10 +47,10 @@ Events demonstrating the connection of art with modern sciences and fields of ac
 - **Locations:** universities and academies, departments of mathematics, art history, programming, philology, economics. Students and professors — the future of Ukraine.    
 - **Participation in the Incrypted program,** which runs many channels and events on crypto literacy for Ukrainians. Collaboration.
 
-### Accompanying materials
+## Accompanying materials
 
 Flyers, postcards, booklet should always contain **hints** for the **cipher-key**.
 
-### sales
+## sales
 
 Works can be sold both in printed and digital versions. All options are prepared by the curator representing the author (agent, gallerist).
