@@ -9,8 +9,8 @@ This is the documentation for the CRYPTOPHASIA project.
 
 Please select your language / Будь ласка, оберіть вашу мову:
 
-* [English Documentation](start_en)
-* [Українська Документація](start_uk)
+* [English Documentation](cryptophasia_en)
+* [Українська Документація](cryptophasia_uk)
 
 ---
 
