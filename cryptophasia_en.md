@@ -19,12 +19,11 @@ We have already merged with the digital. In Tibetan metaphysics, a person has th
 
 ## works
 
-All works are created in **SVG vector format**. A vector file has no physical dimensions; it's printed at the required size without losing quality.
+All works are created in **SVG vector format**. A vector file has no physical dimensions; it's printed at the required size without losing quality. The number of works is constantly growing, the library is expanding, and new cases are being developed.
 
-Currently, there are 198 works:
-- over 100 works - general library    
-- 98 works - project CRYPTOPHASIA    
-The number of works is constantly growing, the library is expanding, and new cases are being developed.
+Currently, there are 198 works:  
+- over 100 works - general library  
+- 98 works - project CRYPTOPHASIA  
 
 Since **vector graphics are scalable**, works can be printed from a postage stamp to a skyscraper without losing quality. Gradient sizes depend on specific tasks and events.
 
