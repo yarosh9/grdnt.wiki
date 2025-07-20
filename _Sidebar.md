@@ -1,5 +1,5 @@
 # Навігація / Navigation
 
 * [Головна | Home](Home)
-* [Початок роботи](Getting-Started_uk) | [Getting Started](Getting-Started)
+* [КРІПТОФАЗІЯ](cryptophasia_uk) | [CRIPTOPHASIA](cryptophasia_en)
 * [Виставка](Exebition_ua) | [Exebition](Exebition)
