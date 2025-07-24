@@ -4,3 +4,4 @@
 
 #### ЧИЯ ПТАШКА ЖИТО ЗʼЇЛА БУЗУК СЯЄ ФІОЛЕТ
 
+https://github.com/yarosh9/grdnt/blob/5b5a290009e1331fe88ebb096e5550b6699e5a58/img/cy331.svg
