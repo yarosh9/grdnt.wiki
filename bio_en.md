@@ -16,4 +16,4 @@
 | 2003-2005 | KSADA, Teaching |
 | 2000-2022 | line2biz, Graphic Design, Advertising, Branding |
 | 2022 | Computer Art Graphics |
-| 2025 | Prospective projects
+| 2025 | [Prospective projects](pproject_en) |
