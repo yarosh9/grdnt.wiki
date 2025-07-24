@@ -2,7 +2,7 @@
 
 #### CRYPTOPHASIA
 * CRYPTOPHASIA 2.0. A new code variant for monochromatic graphics with a more advanced cipher, which can be used in subsequent projects.
-* 12 KEYSPACES. Completion of cryptophasia. Return to digital paper, which can be used in the next project.
+* 12 SPACEBARS. Completion of cryptophasia. Return to digital paper, which can be used in the next project.
 
 #### GEOMETRIC NIGHTMARES
 Dream-like geometric shapes, inorganic. 2-3% of people have experienced geometric nightmares. They saw various geometric shapes: squares, circles, spirals, unnatural labyrinths, and tunnels. Often, these dreams were accompanied by unusual sounds. This phenomenon is poorly studied in both medicine and art. 
