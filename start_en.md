@@ -1,0 +1,19 @@
+# Inception
+
+Gradients began as a Digital Paper project. The idea was to create a series of gradients for postcards, posters, simply wrapping paper, or fabrics. The chosen technology was Inkscape (vector graphics editor) + SVG. Both the editor and the file format are opensource, free, and available for any private use.
+
+The envisioned work plan was as follows:
+* Research into gradients: linear, radial.
+* Research into patterns with gradients.
+* Research into Bezier curves.
+* Research into the animation of gradients, patterns, and grooves.
+
+However, the first stage of gradient study yielded the following results:
+* Linear and radial gradients are essentially the same in their digital foundation.
+* A number of [[glitch codes]] were found.
+* Creation of gradientograms, a gradient cipher [[cipher-key]].
+* Complication of the gradient cipher.
+* Emergence of a meaningful narrative: the CRYPTOPHASIA, 12 KEYSPACES project.
+* Emergence of the GEOMETRIC DREAMS project.
+
+Work on vector gradients started in 2020. That's when the first gradient was created, and to improve it, it became necessary to go beyond the Inkscape vector editor and move on to studying SVG and its code on the open [MDN platform](https://developer.mozilla.org/en-US/docs/Web/SVG), for which it receives immense gratitude. But with the first rocket and artillery strikes on Kharkiv, when reality simply exploded into pieces, gradients and their code transformed into a refuge where logic and beauty served as a counter-thesis to a collapsing world.
