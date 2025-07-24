@@ -23,7 +23,7 @@
            </ol>
        </li>
        <li><b>Manifesto</b>. Computer graphics, digital, 2D vector. The ideas of cryptopunk and crypto-anarchy as most consistent with the direction of metamodernism. Postmodern deconstructions and simulacra have lost relevance in the blockchain and artificial intelligence environment. Metamodernism itself is decentralized like blockchain. It has no capital or clearly defined manifesto. It is a reaction of the collective mind to the senseless, suicidal actions of civilization, the first attempt to integrate the Shadow of the collective unconscious. The artist's task is to change the world for the better with their works. Therefore, hope for the future must always be present in them. But not blind hope, but conscious hope, built on knowledge and empathy.</li>
-       <li><a href="pproject_en.html" target="_blank">Prospective projects</a></li>
+       <li><a href="pproject_en" target="_blank">Prospective projects</a></li>
        <li><b>Education</b>:
            <ol type="1">
                <li>1978-82 Bachelor's, Architecture</li>
