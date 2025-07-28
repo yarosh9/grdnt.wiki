@@ -23,6 +23,7 @@ yarosh9, глітч-ефект від [Pixlr.com/express](https://pixlr.com/expr
 
 [Периферійні пристроїї](https://www.primevideo.com/detail/The-Peripheral/0PE2SANXUROCEZ5W2FD7WGMM9R) 2022 (телесеріал)
 
+
 ### векторні глюки
 
 Ми наявно бачимо: у коді немає жодних трикутників чи пісочних годинників, але на картинках вони є! Звідки?!! Цифрова алхімія...  
