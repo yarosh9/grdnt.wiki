@@ -14,5 +14,9 @@
 yarosh9, глітч-ефєкт від [Pixlr.com/express](https://pixlr.com/express)  
 
 
-<img src="https://github.com/yarosh9/grdnt/blob/0451e1f913f6ba654b202272733b7f8c8b88cd7f/img/photo_2025-06-07_10-06-52ddd.jpg" width="300">  
+<img src="https://github.com/yarosh9/grdnt/blob/5b5a290009e1331fe88ebb096e5550b6699e5a58/img/e604352ae438f6bdd3d22acacdbb60bd81b8b40b_2_690x690.jpeg" width="300">  
+
+классичний глітч   
+
+
 <img src="https://github.com/yarosh9/grdnt/blob/0451e1f913f6ba654b202272733b7f8c8b88cd7f/img/photo_2025-06-07_10-06-52ddd.jpg" width="300">  
