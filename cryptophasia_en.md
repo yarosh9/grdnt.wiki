@@ -1,6 +1,6 @@
 # What is a CRYPTOPHASIA?
 
-> ### !INFO 
+> #### !INFO 
 >Cryptophasia is a unique phenomenon where children, often twins, especially at an early age, create and use their own language that is unintelligible to others. This idioglossia, or "twin language," can include heavily distorted words, simplified grammar, as well as facial expressions and gestures, often mirrored. Essentially, it's an intimate communication system exclusively for the two of them.  
 >  
 
