@@ -7,7 +7,7 @@ In cyberpunk films, glitches are a visual device used to emphasize distorted dig
 
 A glitch, as a code malfunction, can transform into an artifact, an object of meditation and exploration. This is akin to the Japanese aesthetic of [furyu](https://shiseidodojo.wordpress.com/2010/05/09/japanese-aesthetics-furyu/), where unpretentious simplicity, such as a potter's fingerprint on a ceramic cup, becomes an immortalized serendipity. Similar to the work of [Miroslav Tichý](https://www.instagram.com/miroslavtichyphotographs/), who created "magical" photographs with simple cameras by understanding the nature of light, a glitch appears where the material's capabilities are exhausted, and only mastery remains. A glitch is the foundation of digital alchemy.
 
-### Examples
+### examples
 
 <img src="https://github.com/yarosh9/grdnt/blob/0451e1f913f6ba654b202272733b7f8c8b88cd7f/img/photo_2025-06-07_10-06-52ddd.jpg" width="500">  
 
@@ -23,4 +23,4 @@ glitch
 
 [The Peripheral](https://www.primevideo.com/detail/The-Peripheral/0PE2SANXUROCEZ5W2FD7WGMM9R) 2022 (телесеріал)
 
-### Vector glitches
+### vector glitches
