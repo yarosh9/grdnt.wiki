@@ -21,4 +21,4 @@
 
 ***
 <img src="https://github.com/yarosh9/grdnt/blob/0451e1f913f6ba654b202272733b7f8c8b88cd7f/img/photo_2025-06-07_10-06-52ddd.jpg" height="512">
-<img src="https://github.com/yarosh9/grdnt/blob/0451e1f913f6ba654b202272733b7f8c8b88cd7f/img/photo_2025-06-07_10-06-52ddd.jpg" height="512">
+<img src="https://github.com/yarosh9/grdnt/blob/1839f2e998122dd1ba4d5ffda3cb1abe04ffa6ba/img/0064_.png" height="512">
