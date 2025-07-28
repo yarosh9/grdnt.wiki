@@ -6,3 +6,21 @@
 In cyberpunk films, glitches are a visual device used to emphasize distorted digital interfaces, communication interference, implant malfunctions, and the overall atmosphere of technological decay, making them an integral part of the genre's aesthetic.
 
 A glitch, as a code malfunction, can transform into an artifact, an object of meditation and exploration. This is akin to the Japanese aesthetic of [furyu](https://shiseidodojo.wordpress.com/2010/05/09/japanese-aesthetics-furyu/), where unpretentious simplicity, such as a potter's fingerprint on a ceramic cup, becomes an immortalized serendipity. Similar to the work of [Miroslav Tichý](https://www.instagram.com/miroslavtichyphotographs/), who created "magical" photographs with simple cameras by understanding the nature of light, a glitch appears where the material's capabilities are exhausted, and only mastery remains. A glitch is the foundation of digital alchemy.
+
+### Приклади
+
+<img src="https://github.com/yarosh9/grdnt/blob/0451e1f913f6ba654b202272733b7f8c8b88cd7f/img/photo_2025-06-07_10-06-52ddd.jpg" width="500">  
+
+yarosh9, glitch-effect by [Pixlr.com/express](https://pixlr.com/express)  
+
+
+<img src="https://github.com/yarosh9/grdnt/blob/5b5a290009e1331fe88ebb096e5550b6699e5a58/img/e604352ae438f6bdd3d22acacdbb60bd81b8b40b_2_690x690.jpeg" width="500">  
+
+glitch   
+
+
+<img src="https://github.com/yarosh9/grdnt/blob/5b5a290009e1331fe88ebb096e5550b6699e5a58/img/The-Peripheral-titles-Amazon-by-Antibody2.jpg" width="500">  
+
+[The Peripheral](https://www.primevideo.com/detail/The-Peripheral/0PE2SANXUROCEZ5W2FD7WGMM9R) 2022 (телесеріал)
+
+
