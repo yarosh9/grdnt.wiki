@@ -19,4 +19,8 @@ yarosh9, глітч-ефєкт від [Pixlr.com/express](https://pixlr.com/expr
 классичний глітч   
 
 
-<img src="https://github.com/yarosh9/grdnt/blob/0451e1f913f6ba654b202272733b7f8c8b88cd7f/img/photo_2025-06-07_10-06-52ddd.jpg" width="300">  
+<img src="https://github.com/yarosh9/grdnt/blob/5b5a290009e1331fe88ebb096e5550b6699e5a58/img/The-Peripheral-titles-Amazon-by-Antibody2.jpg" width="300">  
+
+хПериферійні пристроїїhttps://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B8%D1%84%D0%B5%D1%80%D1%96%D0%B9%D0%BD%D1%96_%D0%BF%D1%80%D0%B8%D1%81%D1%82%D1%80%D0%BE%D1%97_(%D1%82%D0%B5%D0%BB%D0%B5%D1%81%D0%B5%D1%80%D1%96%D0%B0%D0%BB)() 2022 (телесеріал)
+
+
