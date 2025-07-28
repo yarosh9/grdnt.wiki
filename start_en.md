@@ -11,7 +11,7 @@ The envisioned work plan was as follows:
 However, the first stage of gradient study yielded the following results:
 * Linear and radial gradients are essentially the same in their digital foundation.
 * A number of [glitch codes](glitch_en) were found.
-* Creation of gradientograms, a gradient cipher [cipher-key](enkey_en).
+* Creation of gradientograms, a gradient cipher [encryption key](enkey_en).
 * Complication of the gradient cipher.
 * Emergence of a meaningful narrative: the [CRYPTOPHASIA](https://yarosh9.github.io/grdnt/), [12 SPACEBARS](pproject_en) project.
 * Emergence of the GEOMETRIC DREAMS project.
