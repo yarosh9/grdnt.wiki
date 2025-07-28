@@ -10,10 +10,10 @@ The envisioned work plan was as follows:
 
 However, the first stage of gradient study yielded the following results:
 * Linear and radial gradients are essentially the same in their digital foundation.
-* A number of [[glitch codes]] were found.
+* A number of [glitch codes](glitch_en) were found.
 * Creation of gradientograms, a gradient cipher [cipher-key](enkey_en).
 * Complication of the gradient cipher.
-* Emergence of a meaningful narrative: the CRYPTOPHASIA, 12 SPACEBARS project.
+* Emergence of a meaningful narrative: the [CRYPTOPHASIA](https://yarosh9.github.io/grdnt/), [12 SPACEBARS](pproject_en) project.
 * Emergence of the GEOMETRIC DREAMS project.
 
 Work on vector gradients started in 2020. That's when the first gradient was created, and to improve it, it became necessary to go beyond the Inkscape vector editor and move on to studying SVG and its code on the open [MDN platform](https://developer.mozilla.org/en-US/docs/Web/SVG), for which it receives immense gratitude. But with the first rocket and artillery strikes on Kharkiv, when reality simply exploded into pieces, gradients and their code transformed into a refuge where logic and beauty served as a counter-thesis to a collapsing world.
