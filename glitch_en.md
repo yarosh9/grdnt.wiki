@@ -24,3 +24,8 @@ glitch
 [The Peripheral](https://www.primevideo.com/detail/The-Peripheral/0PE2SANXUROCEZ5W2FD7WGMM9R) 2022 (телесеріал)
 
 ### vector glitches
+
+We clearly see: there are no triangles or hourglasses in the code, but they are present in the images! Where did they come from?!! Digital alchemy...  
+
+<img src="https://github.com/yarosh9/grdnt/blob/1839f2e998122dd1ba4d5ffda3cb1abe04ffa6ba/img/vect_gl001.png" height="450">
+<img src="https://github.com/yarosh9/grdnt/blob/1839f2e998122dd1ba4d5ffda3cb1abe04ffa6ba/img/vect_gl002.png" height="450">
