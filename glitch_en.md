@@ -1,6 +1,6 @@
 # Glitch
 
-> #### !INFO  
+> [!NOTE]    
 >A glitch is a brief, often temporary, malfunction or fault in a system or program, appearing as an unexpected and momentary disruption of normal operation. Video glitches, caused by software bugs, GPU issues, insufficient VRAM, outdated drivers, or system overload, can manifest as image distortion, lines, pixel artifacts, flickering, "dead" or "stuck" pixels, color distortion, "ghosting," or "screen tearing."  
 
 In cyberpunk films, glitches are a visual device used to emphasize distorted digital interfaces, communication interference, implant malfunctions, and the overall atmosphere of technological decay, making them an integral part of the genre's aesthetic.
