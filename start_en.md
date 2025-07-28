@@ -1,6 +1,6 @@
 # Inception
 
-Gradients began as a Digital Paper project. The idea was to create a series of gradients for postcards, posters, simply wrapping paper, or fabrics. The chosen technology was Inkscape (vector graphics editor) + SVG. Both the editor and the file format are opensource, free, and available for any private use.
+Gradients began as a **Digital Paper** project. The idea was to create a series of gradients for postcards, posters, simply wrapping paper, or fabrics. The chosen technology was [Inkscape](https://inkscape.org/) (vector graphics editor) + SVG. Both the editor and the file format are opensource, free, and available for any private use.
 
 The envisioned work plan was as follows:
 * Research into gradients: linear, radial.
