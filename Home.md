@@ -16,4 +16,4 @@ Please select your language / Будь ласка, оберіть вашу мо�
 
 **Quick Links / Швидкі посилання:**
 * [Project Repository / Репозиторій Проекту](https://github.com/yarosh9/svg-gradients_01)
-* [Report an Issue / Повідомити про проблему](https://github.com/yarosh9/svg-gradients_01/issues)
+* [Project Site / Сайт проекту](https://yarosh9.github.io/grdnt/)
