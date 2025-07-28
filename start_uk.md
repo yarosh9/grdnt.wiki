@@ -13,7 +13,7 @@
 * Знайдено низку [глітч коду](glitch_uk).
 * Створення градієнтограм, шифру градієнтів [шифр-ключ](enkey_uk).
 * Ускладнення шифру градієнтів.
-* Вихід на осмислений наратив: проєкт [CRYPTOPHASIA](https://yarosh9.github.io/grdnt/), [12 SPACEBARS](pproject_uk)В.
+* Вихід на осмислений наратив: проєкт [CRYPTOPHASIA](https://yarosh9.github.io/grdnt/), [12 SPACEBARS](pproject_uk).
 * Вихід на проєкт [GEOMETRIC NIGHTMARES](pproject_uk).
 
 
