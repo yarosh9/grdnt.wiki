@@ -2,6 +2,9 @@
 
 Gradients began as a **Digital Paper** project. The idea was to create a series of gradients for postcards, posters, simply wrapping paper, or fabrics. The chosen technology was [Inkscape](https://inkscape.org/) (vector graphics editor) + SVG. Both the editor and the file format are opensource, free, and available for any private use.
 
+> [!NOTE]  
+> There are many different types of paper, from highly specialized technical paper functionally designed for printers to paper for artists, and sometimes even handmade. But what would digital paper look like? Completely digital, but with the perceived impression of being handmade. 
+
 The envisioned work plan was as follows:
 * Research into gradients: linear, radial.
 * Research into patterns with gradients.
