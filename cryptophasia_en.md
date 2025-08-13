@@ -29,7 +29,7 @@ Currently, there are 198 works:
 A vector file must be prepared to a specific print size and converted to the format required by the printer. Therefore, **printing works** requires coordination.
 
 > [!WARNING]
-> The order of the works (in cases) is **IMPORTANT**, as each gradient is a letter in a word, and this order is necessary for deciphering.
+> The order of the gradients (in cases) is **IMPORTANT**, as each gradient is a letter in a word, and this order is necessary for deciphering.
 
 ## cases
 
