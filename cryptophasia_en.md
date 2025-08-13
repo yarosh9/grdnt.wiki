@@ -26,7 +26,7 @@ Currently, there are 198 works:
 - 100 [gradients](gradient_en)  in ten cases (gradientograms) - project [CRYPTOPHASIA](https://yarosh9.github.io/grdnt/index.html)  
 - The number of works is constantly growing, the library is expanding, and new cases are being developed.
 
-A vector format work must be prepared to a specific print size and converted to the format required by the printer. Therefore, **printing works** requires coordination.
+A vector file must be prepared to a specific print size and converted to the format required by the printer. Therefore, **printing works** requires coordination.
 
 > [!WARNING]
 > The order of the works (in cases) is **IMPORTANT**, as each gradient is a letter in a word, and this order is necessary for deciphering.
