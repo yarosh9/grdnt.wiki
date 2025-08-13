@@ -19,11 +19,11 @@ We have already merged with the digital. In Tibetan metaphysics, a person has th
 
 ## works
 
-All works are created in [SVG vector format](vector_en). A vector file has no physical dimensions. Works can be printed from a postage stamp to a skyscraper without losing quality. Gradient sizes depend on specific tasks and events.
+All works are created in [SVG vector format](vector_en). A vector file has no physical dimensions. Works can be printed from a postage stamp to a skyscraper without losing quality. [Gradient](gradient_en) sizes depend on specific tasks and events.
 
 Currently, there are 198 works:  
-- over 100 gradients - [general library](https://yarosh9.github.io/grdnt/allgr.html)  
-- 100 gradients  in ten cases (gradientograms) - project [CRYPTOPHASIA](https://yarosh9.github.io/grdnt/index.html)  
+- over 100 [gradients](gradient_en) - [general library](https://yarosh9.github.io/grdnt/allgr.html)  
+- 100 [gradients](gradient_en)  in ten cases (gradientograms) - project [CRYPTOPHASIA](https://yarosh9.github.io/grdnt/index.html)  
 - The number of works is constantly growing, the library is expanding, and new cases are being developed.
 
 A vector format work must be prepared to a specific print size and converted to the format required by the printer. Therefore, **printing works** requires coordination.
