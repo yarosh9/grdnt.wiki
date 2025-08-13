@@ -10,3 +10,14 @@ All works are done in vector graphics.
 * AI was frequently used in the work, with the author preferring the Google ecosystem, sometimes using other highly specialized AIs like MS Copilot, which is built into VSCode and, in turn, is deeply integrated with GitHub.
 * All works and source files are published and freely available on GitHub under the CC BY 4.0 license, which is suitable for artists.
 
+
+#### Advantages of vector graphics:
+
+* relatively small file size, which is critical for sending via the internet during geocultural events
+* no limitations on physical dimensions, from the facade of a skyscraper to a postage stamp (it is recommended to print with a professional or contact the author)
+* color transformations are possible (with the author's consent or by them personally)
+* the widest selection of physical materials for printing!!! (paper, metal, plastic, film...)
+* synchronous exhibitions can be held in several cities and even countries with a minimal budget, as no transportation of works or customs is required
+* motion is possible!!! SVG vector graphics are easy to animate for presentations during events or other campaigns
+
+
