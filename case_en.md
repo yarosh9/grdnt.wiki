@@ -1,0 +1,9 @@
+# cases
+
+Gradients make up cases (gradientograms, phrases) that can be read using a cipher key. The content of the cases reflects the author's personal attitude toward reality, quotes, and slogans, all connected by a common idea or narrative. It should probably be viewed as a free flow of consciousness, a reaction to current phenomena, and consequently, their manifestation in code.
+
+A case can be framed individually or exhibited in separately designed gradients. The key is to maintain the correct sequence of the works.
+
+A case or cases can be prepared for specific events or exhibitions by arrangement with a curator or organizers. In this instance, it's possible to agree on the content (narratives) and the physical dimensions of the works in advance.
+
+In practice, cases consisting of three gradients that form a person's initials (named cases) are popular as a gift option.
