@@ -31,5 +31,10 @@ Since SVG is a text file, it can be edited not only in vector editors like Inksc
 Working with code is always a creative act. And creativity is impossible without perfectionism. Digital graphics should not only be visually captivating; they should also be elegant and concise internally. By working with AI, the size of one visually complex gradient was minimized to just 874 bytes! It's incredible when a 6x6 meter print can be contained within a few hundred bytes. This is where a kind of digital magic begins, very similar to the almost-lost art of the demoscene.
 
 
+> [!NOTE]  
+> Demoscene is an international computer art subculture where enthusiasts create and compete in the production of short audiovisual programs (known as "demos" and "intros") that showcase complex and impressive graphical effects, animations, and music in real time, often under very strict file size limitations. It is a symbiosis of programming, mathematics, and art, with the goal of demonstrating the creators' virtuosity and creativity by maximizing the computational capabilities of various computer platforms.
+
+
+
 
 
