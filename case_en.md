@@ -1,6 +1,6 @@
 # cases
 
-Gradients make up cases (gradientograms, phrases) that can be read using a cipher key. The content of the cases reflects the author's personal attitude toward reality, quotes, and slogans, all connected by a common idea or narrative. It should probably be viewed as a free flow of consciousness, a reaction to current phenomena, and consequently, their manifestation in code.
+Gradients make up cases (gradientograms, phrases) that can be read using the [encryption key](enkey_en). The content of the cases reflects the author's personal attitude toward reality, quotes, and slogans, all connected by a common idea or narrative. It should probably be viewed as a free flow of consciousness, a reaction to current phenomena, and consequently, their manifestation in code.
 
 A case can be framed individually or exhibited in separately designed gradients. The key is to maintain the correct sequence of the works.
 
