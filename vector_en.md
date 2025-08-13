@@ -26,4 +26,10 @@ All works are done in vector graphics.
 Since SVG is a text file, it can be edited not only in vector editors like Inkscape, Adobe Illustrator, CorelDraw, but also in text editors as code. And this is where it gets most interesting for an artist. When a minimal change in parameters leads to a radical change in the image. Sometimes code errors create strange visual effects that visual editors are incapable of producing. It's a form of digital alchemy.
 
 
+#### Minimalism
+
+Working with code is always a creative act. And creativity is impossible without perfectionism. Digital graphics should not only be visually captivating; they should also be elegant and concise internally. By working with AI, the size of one visually complex gradient was minimized to just 874 bytes! It's incredible when a 6x6 meter print can be contained within a few hundred bytes. This is where a kind of digital magic begins, very similar to the almost-lost art of the demoscene.
+
+
+
 
