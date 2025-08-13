@@ -21,3 +21,9 @@ All works are done in vector graphics.
 * motion is possible!!! SVG vector graphics are easy to animate for presentations during events or other campaigns
 
 
+#### Quality, code cleanliness
+
+Since SVG is a text file, it can be edited not only in vector editors like Inkscape, Adobe Illustrator, CorelDraw, but also in text editors as code. And this is where it gets most interesting for an artist. When a minimal change in parameters leads to a radical change in the image. Sometimes code errors create strange visual effects that visual editors are incapable of producing. It's a form of digital alchemy.
+
+
+
