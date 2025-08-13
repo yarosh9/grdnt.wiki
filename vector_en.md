@@ -8,7 +8,7 @@ All works are done in vector graphics.
 * Editors used were [Inkscape](https://inkscape.org/) (for visual inspection and exploration)
 * [Ms VSCode](https://code.visualstudio.com/) (for controlling and managing the image through SVG code).
 * AI was frequently used in the work, with the author preferring the Google ecosystem, sometimes using other highly specialized AIs like [MS Copilot](https://copilot.microsoft.com/), which is built into VSCode and, in turn, is deeply integrated with [GitHub](https://github.com/).
-* All works and source files are published and freely available on GitHub under the CC BY 4.0 license, which is suitable for artists.
+* All works and source files are published and freely available on GitHub under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license, which is suitable for artists.
 
 
 #### Advantages of vector graphics:
