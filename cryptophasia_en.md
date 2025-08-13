@@ -23,7 +23,7 @@ All works are created in [SVG vector format](vector_en). A vector file has no ph
 
 Currently, there are 198 works:  
 - over 100 [gradients](gradient_en) - [general library](https://yarosh9.github.io/grdnt/allgr.html)  
-- 100 [gradients](gradient_en)  in ten cases (gradientograms) - project [CRYPTOPHASIA](https://yarosh9.github.io/grdnt/index.html)  
+- 100 [gradients](gradient_en)  in ten [cases](case_en) (gradientograms) - project [CRYPTOPHASIA](https://yarosh9.github.io/grdnt/index.html)  
 - The number of works is constantly growing, the library is expanding, and new cases are being developed.
 
 A vector file must be prepared to a specific print size and converted to the format required by the printer. Therefore, **printing works** requires coordination.
@@ -31,10 +31,10 @@ A vector file must be prepared to a specific print size and converted to the for
 > [!WARNING]
 > The order of the gradients (in cases) is **IMPORTANT**, as each gradient is a letter in a word, and this order is necessary for deciphering.
 
-## cases
+## cases (gradientograms)
 
-- Cases are never deciphered for the viewer, but they should know that it's a message with a specific meaning.    
-- Cases can be prepared by arrangement on specific themes.    
+- [Cases](case_en) are never deciphered for the viewer, but they should know that it's a message with a specific meaning.    
+- [Cases](case_en) can be prepared by arrangement on specific themes.    
 - As an addition, if technically feasible, a case can be animated and displayed in a hall on a monitor or monitors.
 
 ## events
