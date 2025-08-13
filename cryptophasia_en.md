@@ -19,7 +19,7 @@ We have already merged with the digital. In Tibetan metaphysics, a person has th
 
 ## works
 
-All works are created in **SVG vector format**. A vector file has no physical dimensions. Works can be printed from a postage stamp to a skyscraper without losing quality. Gradient sizes depend on specific tasks and events.
+All works are created in [SVG vector format](https://developer.mozilla.org/en-US/docs/Web/SVG). A vector file has no physical dimensions. Works can be printed from a postage stamp to a skyscraper without losing quality. Gradient sizes depend on specific tasks and events.
 
 Currently, there are 198 works:  
 - over 100 works - [general library](https://yarosh9.github.io/grdnt/allgr.html)  
