@@ -1,4 +1,4 @@
-# 
+# printing gradients
 
 
 The quality of a tangible, real-world art piece is always dependent on the quality of the technology and materials used. This is especially crucial for gradients, as a poor-quality printer or cheap paper can drastically reduce the beauty and value of the work.
