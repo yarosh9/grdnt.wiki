@@ -44,7 +44,7 @@ Project promotion should ideally target the following places and people.
 Events demonstrating the connection of art with modern sciences and fields of activity:
 
 - **Locations:** universities and academies, departments of mathematics, art history, programming, philology, economics. Students and professors — the future of Ukraine.    
-- **Participation in the Incrypted program,** which runs many channels and events on crypto literacy for Ukrainians. Collaboration.
+- Participation in the [Incrypted](https://incrypted.com/) program, which runs many channels and events on crypto literacy for Ukrainians. Collaboration.
 
 ## Accompanying materials
 
