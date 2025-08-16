@@ -46,9 +46,12 @@ Events demonstrating the connection of art with modern sciences and fields of ac
 - **Locations:** universities and academies, departments of mathematics, art history, programming, philology, economics. Students and professors — the future of Ukraine.    
 - Participation in the [Incrypted](https://incrypted.com/) program, which runs many channels and events on crypto literacy for Ukrainians. Collaboration.
 
-## Accompanying materials
+## accompanying materials
 
 Flyers, postcards, booklet should always contain hints for [the encryption key](enkey_uk).
+
+## copyright:
+All works are protected by the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license from the date of publication, which is stored indefinitely in GitHub repositories.
 
 ## sales
 
