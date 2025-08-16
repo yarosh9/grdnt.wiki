@@ -3,6 +3,13 @@
 > [!NOTE]  
 > In computer graphics, a gradient is a smooth transition from one color to another. It is also called a color ramp or a blended fill. Gradients are widely used to create images, simulate lighting, shadows, and to give objects volume. 
 
+In artistic practice, limiting the palette is not unique. Consider masters like G. Morandi and V. Weisberg in color, or E. Nolde and A. Warhol in form. Reducing the visual means enhances the emotional charge of a work and helps the artist master their tools and materials with virtuosity, which always impacts the viewer.
+
+Limiting the digital palette allows one to focus on the quality, composition, and conceptual depth of the work. We discard everything and keep only gradients and their parameters. It's just a few lines of code, but they open up a universe of digital alchemy.
+
+If, during the Renaissance, Leonardo or Botticelli made their own paints from plants, clay, and minerals, then in digital art, the fundamental elements from which a painting is composed are numbers and code!
+
+Strict functionality: minimum means, maximum result!
 
 The [gradient library](https://yarosh9.github.io/grdnt/allgr.html)   consists of works not tied to specific cases. It's used for creating new gradients, searching for new ideas, and making sketches that could, in principle, become self-sufficient and take part in provocative events.
 
