@@ -52,4 +52,10 @@ Flyers, postcards, booklet should always contain hints for [the encryption key](
 
 ## sales
 
-Works can be sold both in printed and digital versions. All options are prepared by the curator (agent, gallerist) representing the author (agent, gallerist).
+Artwork can be sold as a physical print on paper or as a digital file.
+
+Each gradient can be published as an **NFT** and sold for **cryptocurrency**. The digital file is first submitted for **lazy minting**, which means there's no upfront fee. The fee is charged only after a direct purchase of the file.
+
+An optional feature is **phygital** sales, where a physical print or case is sold with a connected NFT token, which is a very cool option. An automatic royalty split to different crypto wallets is also an optional (and exotic) possibility.
+
+All options are discussed with a curator who represents the artist (an agent or gallerist).
