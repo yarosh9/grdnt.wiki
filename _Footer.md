@@ -1,4 +1,4 @@
 
 
-**© 2025 Igor V. Yaroshenko.** This work is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) License: [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)
+**© 2025 Igor V. Yaroshenko.** This work is licensed under [a Creative Commons Attribution 4.0 International CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
