@@ -3,7 +3,7 @@
 > [!NOTE]  
 > In computer graphics, a gradient is a smooth transition from one color to another. It is also called a color ramp or a blended fill. Gradients are widely used to create images, simulate lighting, shadows, and to give objects volume. 
 
-In artistic practice, limiting the palette is not unique. Consider masters like G. Morandi and V. Weisberg in color, or E. Nolde and A. Warhol in form. Reducing the visual means enhances the emotional charge of a work and helps the artist master their tools and materials with virtuosity, which always impacts the viewer.
+In artistic practice, limiting the palette is not unique. Consider masters like [G. Morandi](https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%BE%D1%80%D0%B4%D0%B6%D0%BE_%D0%9C%D0%BE%D1%80%D0%B0%D0%BD%D0%B4%D1%96) and V. Weisberg in color, or E. Nolde and A. Warhol in form. Reducing the visual means enhances the emotional charge of a work and helps the artist master their tools and materials with virtuosity, which always impacts the viewer.
 
 Limiting the digital palette allows one to focus on the quality, composition, and conceptual depth of the work. We discard everything and keep only gradients and their parameters. It's just a few lines of code, but they open up a universe of digital alchemy.
 
