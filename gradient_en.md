@@ -11,6 +11,8 @@ If, during the Renaissance, Leonardo or Botticelli made their own paints from pl
 
 Strict functionality: minimum means, maximum result!
 
+What began as digital paper has evolved into an exploration of the profound principles of graphics, the foundation upon which it stands, and a creative mastery of this new space.
+
 The [gradient library](https://yarosh9.github.io/grdnt/allgr.html)   consists of works not tied to specific cases. It's used for creating new gradients, searching for new ideas, and making sketches that could, in principle, become self-sufficient and take part in provocative events.
 
 
