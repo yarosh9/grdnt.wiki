@@ -13,6 +13,11 @@ All works are done in vector graphics.
 
 #### Advantages of vector graphics:
 
+<img src="https://github.com/yarosh9/grdnt/blob/7af5f34860981cca7e89b9e4159ad3d4163b7ca2/img/z00m_1.jpg" width="600">   
+<img src="https://github.com/yarosh9/grdnt/blob/7af5f34860981cca7e89b9e4159ad3d4163b7ca2/img/z00m_2.jpg" width="600">   
+
+zoom of vector
+
 * relatively small file size, which is critical for sending via the internet during geocultural events
 * no limitations on physical dimensions, from the facade of a skyscraper to a postage stamp (it is recommended to print with a professional or contact the author)
 * color transformations are possible (with the author's consent or by them personally)
