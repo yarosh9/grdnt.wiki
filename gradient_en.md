@@ -8,7 +8,7 @@
 
 simple and art gradient   
 
-<img src="https://github.com/yarosh9/grdnt/blob/7af5f34860981cca7e89b9e4159ad3d4163b7ca2/img/grnt_002.jpg" width="603">   
+<img src="https://github.com/yarosh9/grdnt/blob/7af5f34860981cca7e89b9e4159ad3d4163b7ca2/img/grnt_002.jpg" width="605">   
 
 gradient and its code   
 
