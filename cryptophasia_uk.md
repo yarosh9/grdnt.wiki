@@ -45,8 +45,11 @@ VSCode, svg, radialgradient
 
 ## Кейси (градієнтограми)
 
-<img src="https://github.com/yarosh9/grdnt/blob/034c514372eb7860258da59dc4ce1f11649e3413/img/00vmb123frame.png" width="600">   
+<img src="https://github.com/yarosh9/grdnt/blob/7af5f34860981cca7e89b9e4159ad3d4163b7ca2/img/case333.jpg" width="600">   
+
 кейс   
+
+
 
 <img src="https://github.com/yarosh9/grdnt/blob/034c514372eb7860258da59dc4ce1f11649e3413/img/00vmb123frame.png" width="600">   
 
