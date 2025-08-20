@@ -18,6 +18,9 @@ Igor V. Yaroshenko
 We have already merged with the digital. In Tibetan metaphysics, a person has three bodies: mental, energetic, and physical. Today, we should recognize that each of us has a **DIGITAL BODY** — a phone number, bank card, various ID codes, a home address on Google Maps, traces in social networks, online purchases, even a personal photograph — these are pixels assembled by code. All this data is described in metadata, which in itself transforms into a tool and sometimes into art. The era of metamodernism. We move through digital tunnels, leaping over piles of rudimentary code; we perceive [monitor glitches](glitch_en) as brushstrokes on a canvas; we search for lost files in the depths of the web, and they immediately turn into new, digital antiques. Under the sophisticated pressure of mass media, corporations absorb our metadata, transforming it into new, imposed habits. Our Personas no longer reflect our Self, and it retreats further and further from them into its own Shadow. Such is the price of total control. But this state of affairs will not be eternal; humanity is already looking for a way out of this situation. And creative people, as always, are the first on these barricades. It doesn't matter what you work with — paints, sound, texts, code. Today, the personal narrative withers, and in its place, a new one emerges — how what you do will change the reality around you.
 
 ## works (gradients)
+<img src="https://github.com/yarosh9/grdnt/blob/034c514372eb7860258da59dc4ce1f11649e3413/img/grnt_001.jpg" width="600">   
+
+VSCode, svg, radialgradient   
 
 All works are created in [SVG vector format](vector_en). A vector file has no physical dimensions. Works can be printed from a postage stamp to a skyscraper without losing quality. [Gradient](gradient_en) sizes depend on specific tasks and events.
 
@@ -33,11 +36,25 @@ A vector file must be prepared to a specific print size and converted to the for
 
 ## cases (gradientograms)
 
+A Case (Gradientogram) is a set of several gradients combined with a very specific message, phrase, or initials.
+
+<img src="https://github.com/yarosh9/grdnt/blob/7af5f34860981cca7e89b9e4159ad3d4163b7ca2/img/case333.jpg" width="600">   
+
+a case   
+
+<img src="https://github.com/yarosh9/grdnt/blob/034c514372eb7860258da59dc4ce1f11649e3413/img/00vmb123frame.png" width="600">   
+
+iinitials case   
+
+
 - [Cases](case_en) are never deciphered for the viewer, but they should know that it's a message with a specific meaning.    
 - [Cases](case_en) can be prepared by arrangement on specific themes.    
 - As an addition, if technically feasible, a case can be animated and displayed in a hall on a monitor or monitors.
 
 ## events
+A Case (Gradientogram) is a set of several gradients combined with a very specific message, phrase, or initials.   
+
+
 
 Project promotion should ideally target the following places and people.
 
