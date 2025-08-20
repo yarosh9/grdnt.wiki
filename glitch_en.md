@@ -28,5 +28,5 @@ glitch
 
 We clearly see: there are no triangles or hourglasses in the code, but they are present in the images! Where did they come from?!! Digital alchemy...  
 
-<img src="https://github.com/yarosh9/grdnt/blob/1839f2e998122dd1ba4d5ffda3cb1abe04ffa6ba/img/vect_gl001.png" height="600">
-<img src="https://github.com/yarosh9/grdnt/blob/1839f2e998122dd1ba4d5ffda3cb1abe04ffa6ba/img/vect_gl002.png" height="600">
+<img src="https://github.com/yarosh9/grdnt/blob/1839f2e998122dd1ba4d5ffda3cb1abe04ffa6ba/img/vect_gl001.png" width="600">
+<img src="https://github.com/yarosh9/grdnt/blob/1839f2e998122dd1ba4d5ffda3cb1abe04ffa6ba/img/vect_gl002.png" width="600">
