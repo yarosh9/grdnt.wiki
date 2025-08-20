@@ -31,6 +31,9 @@ Currently, there are 198 works:
 
 A vector file must be prepared to a specific print size and converted to the format required by the printer. Therefore, [printing works](print_en) requires coordination.
 
+> [!NOTE]
+> The [gradient library | GradientGarden](https://yarosh9.github.io/grdnt/allgr.html)   consists of works not tied to specific cases. It's used for creating new gradients, searching for new ideas, and making sketches that could, in principle, become self-sufficient and take part in provocative events.
+
 > [!WARNING]
 > The order of the gradients (in cases) is **IMPORTANT**, as each gradient is a letter in a word, and this order is necessary for deciphering.
 
