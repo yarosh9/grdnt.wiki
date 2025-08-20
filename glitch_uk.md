@@ -30,6 +30,6 @@ yarosh9, глітч-ефект від [Pixlr.com/express](https://pixlr.com/expr
 Ми наявно бачимо: у коді немає жодних трикутників чи пісочних годинників, але на картинках вони є! Звідки?!! Цифрова алхімія...  
 
 <img src="https://github.com/yarosh9/grdnt/blob/1839f2e998122dd1ba4d5ffda3cb1abe04ffa6ba/img/vect_gl001.png" width="600">
-<img src="https://github.com/yarosh9/grdnt/blob/1839f2e998122dd1ba4d5ffda3cb1abe04ffa6ba/img/vect_gl002.png" >width="600"
+<img src="https://github.com/yarosh9/grdnt/blob/1839f2e998122dd1ba4d5ffda3cb1abe04ffa6ba/img/vect_gl002.png" width="600">
 
 
