@@ -7,7 +7,10 @@ The quality of a tangible, real-world art piece is always dependent on the quali
 > [!NOTE]
 > Printing can be done on a variety of materials and with different printers. The possibilities for experimentation are endless. For example, it would be very interesting to experiment with gradients and how they appear in holography — through holographic engraving or thermal printing on metal. It’s important to carefully study the available technology and its limitations with specialists. And, of course, finances.
 
-№№№№ printing on paper
+<img src="https://github.com/yarosh9/grdnt/blob/44d31cd59128887ffc1fcd0f9daff45a36d55f18/img/photo_0333.jpg" width="600">   
+<img src="https://github.com/yarosh9/grdnt/blob/44d31cd59128887ffc1fcd0f9daff45a36d55f18/img/grnt_003.jpg" width="600">   
+
+#### printing on paper
 
 For printing, it's best to use proofing printers. This is professional printing equipment designed for accurate color and image quality. These printers typically have very high resolution and can handle large paper sizes.
 
