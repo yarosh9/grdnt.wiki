@@ -9,7 +9,8 @@ A glitch, as a code malfunction, can transform into an artifact, an object of me
 
 ### examples
 
-<img src="https://github.com/yarosh9/grdnt/blob/0451e1f913f6ba654b202272733b7f8c8b88cd7f/img/photo_2025-06-07_10-06-52ddd.jpg" width="500">  
+<img src="https://github.com/yarosh9/grdnt/blob/0451e1f913f6ba654b202272733b7f8c8b88cd7f/img/photo_2025-06-07_10-06-52ddd.jpg" width="300">
+<img src="https://github.com/yarosh9/grdnt/blob/7af5f34860981cca7e89b9e4159ad3d4163b7ca2/img/photo_2025-06-07_10-06-52.jpg" width="300">
 
 yarosh9, glitch-effect by [Pixlr.com/express](https://pixlr.com/express)  
 
