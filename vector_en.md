@@ -38,7 +38,7 @@ Since SVG is a text file, it can be edited not only in vector editors like Inksc
 
 Shockingly small size of vector graphics - 847 Bytes!
 
-Working with code is always a creative act. And creativity is impossible without perfectionism. Digital graphics should not only be visually captivating; they should also be elegant and concise internally. By working with AI, the size of one visually complex gradient was minimized to just 874 bytes! It's incredible when a 6x6 meter print can be contained within a few hundred bytes. This is where a kind of digital magic begins, very similar to the almost-lost art of the demoscene.
+Working with code is always a creative act. And creativity is impossible without perfectionism. Digital graphics should not only be visually captivating; they should also be elegant and concise internally. By working with AI, the size of one visually complex gradient was minimized to just 847 bytes! It's incredible when a 6x6 meter print can be contained within a few hundred bytes. This is where a kind of digital magic begins, very similar to the almost-lost art of the demoscene.
 
 
 > [!NOTE]  
