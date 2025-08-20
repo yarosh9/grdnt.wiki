@@ -9,17 +9,18 @@
 
 ### приклади
 
-<img src="https://github.com/yarosh9/grdnt/blob/0451e1f913f6ba654b202272733b7f8c8b88cd7f/img/photo_2025-06-07_10-06-52ddd.jpg" width="500">  
+<img src="https://github.com/yarosh9/grdnt/blob/0451e1f913f6ba654b202272733b7f8c8b88cd7f/img/photo_2025-06-07_10-06-52ddd.jpg" width="300">
+<img src="https://github.com/yarosh9/grdnt/blob/7af5f34860981cca7e89b9e4159ad3d4163b7ca2/img/photo_2025-06-07_10-06-52.jpg" width="300"> 
 
 yarosh9, глітч-ефект від [Pixlr.com/express](https://pixlr.com/express)  
 
 
-<img src="https://github.com/yarosh9/grdnt/blob/5b5a290009e1331fe88ebb096e5550b6699e5a58/img/e604352ae438f6bdd3d22acacdbb60bd81b8b40b_2_690x690.jpeg" width="500">  
+<img src="https://github.com/yarosh9/grdnt/blob/5b5a290009e1331fe88ebb096e5550b6699e5a58/img/e604352ae438f6bdd3d22acacdbb60bd81b8b40b_2_690x690.jpeg" width="600">  
 
 классичний глітч   
 
 
-<img src="https://github.com/yarosh9/grdnt/blob/5b5a290009e1331fe88ebb096e5550b6699e5a58/img/The-Peripheral-titles-Amazon-by-Antibody2.jpg" width="500">  
+<img src="https://github.com/yarosh9/grdnt/blob/5b5a290009e1331fe88ebb096e5550b6699e5a58/img/The-Peripheral-titles-Amazon-by-Antibody2.jpg" width="600">  
 
 [Периферійні пристроїї](https://www.primevideo.com/detail/The-Peripheral/0PE2SANXUROCEZ5W2FD7WGMM9R) 2022 (телесеріал)
 
@@ -28,7 +29,7 @@ yarosh9, глітч-ефект від [Pixlr.com/express](https://pixlr.com/expr
 
 Ми наявно бачимо: у коді немає жодних трикутників чи пісочних годинників, але на картинках вони є! Звідки?!! Цифрова алхімія...  
 
-<img src="https://github.com/yarosh9/grdnt/blob/1839f2e998122dd1ba4d5ffda3cb1abe04ffa6ba/img/vect_gl001.png" height="300">
-<img src="https://github.com/yarosh9/grdnt/blob/1839f2e998122dd1ba4d5ffda3cb1abe04ffa6ba/img/vect_gl002.png" height="300">
+<img src="https://github.com/yarosh9/grdnt/blob/1839f2e998122dd1ba4d5ffda3cb1abe04ffa6ba/img/vect_gl001.png" width="600">
+<img src="https://github.com/yarosh9/grdnt/blob/1839f2e998122dd1ba4d5ffda3cb1abe04ffa6ba/img/vect_gl002.png" >width="600"
 
 
