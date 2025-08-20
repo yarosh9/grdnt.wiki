@@ -34,8 +34,8 @@
 
 #### Мінімалізм
 
-<img src="https://github.com/yarosh9/grdnt/blob/7af5f34860981cca7e89b9e4159ad3d4163b7ca2/img/size_1.jpg" width="600">   
-<img src="https://github.com/yarosh9/grdnt/blob/7af5f34860981cca7e89b9e4159ad3d4163b7ca2/img/size_2.jpg" width="600">   
+<img src="https://github.com/yarosh9/grdnt/blob/7af5f34860981cca7e89b9e4159ad3d4163b7ca2/img/size_1.jpg" width="300">
+<img src="https://github.com/yarosh9/grdnt/blob/7af5f34860981cca7e89b9e4159ad3d4163b7ca2/img/size_2.jpg" width="300">   
 
 шокуючи малий розмір векторної графіки - 847 Байт!
 
