@@ -15,7 +15,7 @@ A glitch, as a code malfunction, can transform into an artifact, an object of me
 yarosh9, glitch-effect by [Pixlr.com/express](https://pixlr.com/express)  
 
 
-<img src="https://github.com/yarosh9/grdnt/blob/5b5a290009e1331fe88ebb096e5550b6699e5a58/img/e604352ae438f6bdd3d22acacdbb60bd81b8b40b_2_690x690.jpeg" width="600">  
+<img src="https://github.com/yarosh9/grdnt/blob/44d31cd59128887ffc1fcd0f9daff45a36d55f18/img/e604352ae438f6bdd3d22acacdbb60bd81b8b40b_2_690x690.jpeg" width="600">  
 
 glitch   
 
