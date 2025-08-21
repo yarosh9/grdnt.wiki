@@ -5,14 +5,14 @@
 
 У кіберпанк-фільмах глітчі — це візуальний прийом, що підкреслює спотворення цифрових інтерфейсів, перешкоди зв'язку, збої імплантів та загальну атмосферу технологічного занепаду, що робить їх частиною естетики жанру.
 
-Глітч, як збій коду, може трансформуватися в артефакт, об'єкт медитації та дослідження. Це схоже на японську естетику [фурю](https://shiseidodojo.wordpress.com/2010/05/09/japanese-aesthetics-furyu/), де безхитрісна простота, наприклад, відбиток пальця на гончарній чашці, стає увічненою випадковістю. Подібно до творчості [Мирослава Тихого](https://www.instagram.com/miroslavtichyphotographs/), який створював "чарівні" фотографії саморобними камерами, розуміючи природу світла, глітч проявляється там, де можливості матеріалу вичерпані, і залишається лише майстерність. Глітч — це основа цифрової алхімії.
+Глітч, як збій коду, може трансформуватися в артефакт, об'єкт медитації та дослідження. Це схоже на японську естетику [фурю &#8599;](https://shiseidodojo.wordpress.com/2010/05/09/japanese-aesthetics-furyu/), де безхитрісна простота, наприклад, відбиток пальця на гончарній чашці, стає увічненою випадковістю. Подібно до творчості [Мирослава Тихого &#8599;](https://www.instagram.com/miroslavtichyphotographs/), який створював "чарівні" фотографії саморобними камерами, розуміючи природу світла, глітч проявляється там, де можливості матеріалу вичерпані, і залишається лише майстерність. Глітч — це основа цифрової алхімії.
 
 ### приклади
 
 <img src="https://github.com/yarosh9/grdnt/blob/0451e1f913f6ba654b202272733b7f8c8b88cd7f/img/photo_2025-06-07_10-06-52ddd.jpg" width="300">
 <img src="https://github.com/yarosh9/grdnt/blob/7af5f34860981cca7e89b9e4159ad3d4163b7ca2/img/photo_2025-06-07_10-06-52.jpg" width="300"> 
 
-yarosh9, глітч-ефект від [Pixlr.com/express](https://pixlr.com/express)  
+yarosh9, глітч-ефект від [Pixlr.com/express &#8599;](https://pixlr.com/express)  
 
 
 <img src="https://github.com/yarosh9/grdnt/blob/44d31cd59128887ffc1fcd0f9daff45a36d55f18/img/e604352ae438f6bdd3d22acacdbb60bd81b8b40b_2_690x690.jpeg" width="600">  
@@ -22,7 +22,7 @@ yarosh9, глітч-ефект від [Pixlr.com/express](https://pixlr.com/expr
 
 <img src="https://github.com/yarosh9/grdnt/blob/5b5a290009e1331fe88ebb096e5550b6699e5a58/img/The-Peripheral-titles-Amazon-by-Antibody2.jpg" width="600">  
 
-[Периферійні пристроїї](https://www.primevideo.com/detail/The-Peripheral/0PE2SANXUROCEZ5W2FD7WGMM9R) 2022 (телесеріал)
+[Периферійні пристроїї &#8599;](https://www.primevideo.com/detail/The-Peripheral/0PE2SANXUROCEZ5W2FD7WGMM9R) 2022 (телесеріал)
 
 
 ### векторні глюки
