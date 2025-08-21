@@ -20,7 +20,7 @@ If, during the Renaissance, Leonardo or Botticelli made their own paints from pl
 
 Strict functionality: minimum means, maximum result!
 
-What began as [digital paper](start_en) has evolved into an exploration of the profound principles of graphics, the foundation upon which it stands, and a creative mastery of this new space.
+What began as [digital paper](start_en) has evolved into an exploration of the profound principles of digital graphics, the foundation upon which it stands, and a creative mastery of this new space.
 
 > [!WARNING]
 > If a gradient needs to be printed in a 3x3 meter or 6x6 meter size for an event, this must be coordinated with the author. For such a large size, [the work needs to be technically prepared](print_en).
