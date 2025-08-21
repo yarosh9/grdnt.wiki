@@ -5,7 +5,7 @@
 
 In cyberpunk films, glitches are a visual device used to emphasize distorted digital interfaces, communication interference, implant malfunctions, and the overall atmosphere of technological decay, making them an integral part of the genre's aesthetic.
 
-A glitch, as a code malfunction, can transform into an artifact, an object of meditation and exploration. This is akin to the Japanese aesthetic of [furyu](https://shiseidodojo.wordpress.com/2010/05/09/japanese-aesthetics-furyu/), where unpretentious simplicity, such as a potter's fingerprint on a ceramic cup, becomes an immortalized serendipity. Similar to the work of [Miroslav Tichý](https://www.instagram.com/miroslavtichyphotographs/), who created "magical" photographs with simple cameras by understanding the nature of light, a glitch appears where the material's capabilities are exhausted, and only mastery remains. A glitch is the foundation of digital alchemy.
+A glitch, as a code malfunction, can transform into an artifact, an object of meditation and exploration. This is akin to the Japanese aesthetic of [furyu &#8599;](https://shiseidodojo.wordpress.com/2010/05/09/japanese-aesthetics-furyu/), where unpretentious simplicity, such as a potter's fingerprint on a ceramic cup, becomes an immortalized serendipity. Similar to the work of [Miroslav Tichý &#8599;](https://www.instagram.com/miroslavtichyphotographs/), who created "magical" photographs with simple cameras by understanding the nature of light, a glitch appears where the material's capabilities are exhausted, and only mastery remains. A glitch is the foundation of digital alchemy.
 
 ### examples
 
