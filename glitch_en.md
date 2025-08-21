@@ -22,7 +22,7 @@ glitch
 
 <img src="https://github.com/yarosh9/grdnt/blob/5b5a290009e1331fe88ebb096e5550b6699e5a58/img/The-Peripheral-titles-Amazon-by-Antibody2.jpg" width="600">  
 
-[The Peripheral](https://www.primevideo.com/detail/The-Peripheral/0PE2SANXUROCEZ5W2FD7WGMM9R) 2022 (телесеріал)
+[The Peripheral &#8599;](https://www.primevideo.com/detail/The-Peripheral/0PE2SANXUROCEZ5W2FD7WGMM9R) 2022 (телесеріал)
 
 ### vector glitches
 
