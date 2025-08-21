@@ -4,7 +4,7 @@
 * [КРІПТОФАЗІЯ](cryptophasia_uk) | [CRIPTOPHASIA](cryptophasia_en)
 * [CV](cv_uk), [БІО](bio_uk) | [CV](cv_en), [БІО](bio_en)
 * [Початок](start_uk) | [Incption](start_en)
-* [Градієнт](_gradient_uk) | [Gradient](gradient_en)
+* [Градієнт](gradient_uk) | [Gradient](gradient_en)
 * [Кейси](start_uk) | [Cases](case_en)
 * [Друк](print_uk) | [Print](print_en)
 * [Чому вектор](vector_uk) | [Why Vector](vector_en)
