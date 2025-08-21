@@ -39,7 +39,7 @@ A vector file must be prepared to a specific print size and converted to the for
 
 ## cases (gradientograms)
 
-A Case (Gradientogram) is a set of several gradients combined with a very specific message, phrase, or initials.
+[A Case](case_en) (Gradientogram) is a set of several gradients combined with a very specific message, phrase, or initials.
 
 <img src="https://github.com/yarosh9/grdnt/blob/7af5f34860981cca7e89b9e4159ad3d4163b7ca2/img/case333.jpg" width="600">   
 
@@ -64,14 +64,14 @@ Project promotion should ideally target the following places and people.
 Events demonstrating the connection of art with modern sciences and fields of activity:
 
 - **Locations:** universities and academies, departments of mathematics, art history, programming, philology, economics. Students and professors — the future of Ukraine.    
-- Participation in the [Incrypted](https://incrypted.com/) program, which runs many channels and events on crypto literacy for Ukrainians. Collaboration.
+- Participation in the [Incrypted &#8599;](https://incrypted.com/) program, which runs many channels and events on crypto literacy for Ukrainians. Collaboration.
 
 ## accompanying materials
 
 Flyers, postcards, booklet should always contain hints for [the encryption key](enkey_uk).
 
 ## copyright:
-All works are protected by the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license from the date of publication, which is stored indefinitely in GitHub repositories.
+All works are protected by the [CC BY 4.0 &#8599;](https://creativecommons.org/licenses/by/4.0/) license from the date of publication, which is stored indefinitely in GitHub repositories.
 
 ## sales
 
@@ -79,6 +79,6 @@ Artwork can be sold as a physical print on paper or as a digital file.
 
 Each gradient can be published as an **NFT** and sold for **cryptocurrency**. The digital file is first submitted for **lazy minting**, which means there's no upfront fee. The fee is charged only after a direct purchase of the file.
 
-An optional feature is [phygital](https://opensea.io/learn/nft/what-are-phygital-nfts) sales, where a physical print or case is sold with a connected NFT token, which is a very cool option. An automatic royalty split to different crypto wallets is also an optional (and exotic) possibility.
+An optional feature is [phygital &#8599;](https://opensea.io/learn/nft/what-are-phygital-nfts) sales, where a physical print or case is sold with a connected NFT token, which is a very cool option. An automatic royalty split to different crypto wallets is also an optional (and exotic) possibility.
 
 All options are discussed with a curator who represents the artist (an agent or gallerist).
