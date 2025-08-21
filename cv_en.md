@@ -9,15 +9,15 @@
                <li>+380 99 305 38 79</li>
                <li><a href="mailto:yarosh9@gmail.com">yarosh9@gmail.com</a></li>
                <li>GitHub Website (gradients): <a href="https://yarosh9.github.io/grdnt/" target="_blank">CRYPTOPHASIA</a></li>
-               <li>Website: <a href="http://www.line2.biz" target="_blank">www.line2.biz</a></li>
-               <li>Website: <a href="https://artsun.com/yaroshenko.htm" target="_blank">www.artsun.com | art collection of Igor Yaroshenko</a></li>
+               <li>Website: <a href="http://www.line2.biz" target="_blank">www.line2.biz &#8599;</a></li>
+               <li>Website: <a href="https://artsun.com/yaroshenko.htm" target="_blank">www.artsun.com | art collection of Igor Yaroshenko &#8599;</a></li>
                <li>Telegram: <a href="https://t.me/Yarosh9" target="_blank">Telegram: Contact @Yarosh9</a></li>
                <li>Social Media:
                    <ol type="1">
-                       <li>Facebook: <a href="https://www.facebook.com/yarosh99" target="_blank">Yaroshenko Igor | Facebook</a></li>
-                       <li>Pinterest: <a href="https://www.pinterest.com/yarosh8/_created/" target="_blank">Pinterest yarosh8</a></li>
-                       <li>Cara: <a href="https://cara.app/yarosh8" target="_blank">Igor Yaroshenko | Cara - Artist Social & Portfolio Platform</a></li>
-                       <li>LinkedIn: <a href="https://www.linkedin.com/in/yarosh9/" target="_blank">linkedin.com/in/yarosh9/</a></li>
+                       <li>Facebook: <a href="https://www.facebook.com/yarosh99" target="_blank">Yaroshenko Igor | Facebook &#8599;</a></li>
+                       <li>Pinterest: <a href="https://www.pinterest.com/yarosh8/_created/" target="_blank">Pinterest yarosh8 &#8599;</a></li>
+                       <li>Cara: <a href="https://cara.app/yarosh8" target="_blank">Igor Yaroshenko | Cara - Artist Social & Portfolio Platform &#8599;</a></li>
+                       <li>LinkedIn: <a href="https://www.linkedin.com/in/yarosh9 &#8599;" target="_blank">linkedin.com/in/yarosh9/</a></li>
                    </ol>
                </li>
            </ol>
