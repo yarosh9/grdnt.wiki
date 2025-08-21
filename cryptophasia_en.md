@@ -55,16 +55,13 @@ iinitials case
 - As an addition, if technically feasible, a case can be animated and displayed in a hall on a monitor or monitors.
 
 ## events
-A Case (Gradientogram) is a set of several gradients combined with a very specific message, phrase, or initials.   
 
+Events demonstrating the connection between art and modern sciences and fields of activity:
 
+- Venues: Universities and academies, including departments of mathematics, art history, programming, philology, and economics. Target audience: Students and lecturers who, in the context of emerging artificial intelligence and the reshaping of many professions, need to be given a vision of creative thinking.
 
-Project promotion should ideally target the following places and people.
+- Participation in the [Incrypted ↗](https://incrypted.com/) program, which runs multiple channels and events to promote crypto literacy among Ukrainians. Target audience: Collaboration with managers, programmers, and traders involved in the crypto industry.
 
-Events demonstrating the connection of art with modern sciences and fields of activity:
-
-- **Locations:** universities and academies, departments of mathematics, art history, programming, philology, economics. Students and professors — the future of Ukraine.    
-- Participation in the [Incrypted &#8599;](https://incrypted.com/) program, which runs many channels and events on crypto literacy for Ukrainians. Collaboration.
 
 ## accompanying materials
 
