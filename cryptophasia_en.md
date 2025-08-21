@@ -4,7 +4,7 @@
 >Cryptophasia is a unique phenomenon where children, often twins, especially at an early age, create and use their own language that is unintelligible to others. This idioglossia, or "twin language," can include heavily distorted words, simplified grammar, as well as facial expressions and gestures, often mirrored. Essentially, it's an intimate communication system exclusively for the two of them.  
 >  
 
-Cryptophasia — Is it likely a sign of hidden anxiety or potential hopes for the future? A failed attempt at symbiosis with AI, in which the AI was never able to read a single gradientogram, even though it was used at [the encryption stage](enkey_en). But it is also a naive attempt to create new methods and meanings in which a person will realize their uniqueness and embrace integration with the digital world cheerfully and easily.
+Cryptophasia — Is it likely a sign of hidden anxiety or potential hopes for the future? A failed attempt at symbiosis with AI, in which the AI was never able to read a single gradientogram, even though it was used at [the encryption stage](enkey_en). But it is also [a naive attempt](start_en) to create new methods and meanings in which a person will realize their uniqueness and embrace integration with the digital world cheerfully and easily.
 
 Cryptophasia as an Artistic Code. The language of [gradients](gradient_en) — visual, encrypted, emotional. It stands on the edge of communication and mystery. This isn't just cryptography; it's the poetics of misunderstanding and deciphering. It's not just a cipher; it's an intuitive bridge between the personal and the universal. A term from psychology integrated into contemporary art.
 
