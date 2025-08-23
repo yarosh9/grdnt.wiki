@@ -23,7 +23,7 @@ zoom of vector
 * color transformations are possible (with the author's consent or by them personally)
 * the widest selection of physical materials for printing!!! (paper, metal, plastic, film...)
 * synchronous exhibitions can be held in several cities and even countries with a minimal budget, as no transportation of works or customs is required
-* motion is possible!!! SVG vector graphics are easy to animate for presentations during events or other campaigns
+* motion is possible!!! [SVG vector graphics are easy to animate](https://yarosh9.github.io/grdnt/anim.html) for presentations during events or other campaigns
 
 
 #### Quality, code cleanliness
