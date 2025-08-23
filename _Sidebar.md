@@ -6,5 +6,6 @@
 * [Початок](start_uk) | [Incption](start_en)
 * [Градієнт](gradient_uk) | [Gradient](gradient_en)
 * [Кейси](case_uk) | [Cases](case_en)
-* [Друк](print_uk) | [Print](print_en)
 * [Чому вектор](vector_uk) | [Why Vector](vector_en)
+* [Друк](print_uk) | [Print](print_en)
+
