@@ -52,7 +52,7 @@ iinitials case
 
 - [Cases](case_en) are never deciphered for the viewer, but they should know that it's a message with a specific meaning.    
 - [Cases](case_en) can be prepared by arrangement on specific themes.    
-- As an addition, if technically feasible, a case can be animated and displayed in a hall on a monitor or monitors.
+- As an addition, if technically feasible, a case [can be animated](https://yarosh9.github.io/grdnt/anim.html) and displayed in a hall on a monitor or monitors.
 
 ## events
 
