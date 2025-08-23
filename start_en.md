@@ -9,7 +9,7 @@ The envisioned work plan was as follows:
 * Research into gradients: linear, radial.
 * Research into patterns with gradients.
 * Research into Bezier curves.
-* Research into the animation of gradients, patterns, and grooves.
+* Research into the [animation](https://yarosh9.github.io/grdnt/anim.html) of gradients, patterns, and grooves.
 
 However, the first stage of gradient study yielded the following results:
 * Linear and radial gradients are essentially the same in their digital foundation.
