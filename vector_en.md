@@ -19,7 +19,7 @@ All works are done in vector graphics.
 zoom of vector
 
 * relatively small file size, which is critical for sending via the internet during geocultural events
-* no limitations on physical dimensions, from the facade of a skyscraper to a postage stamp (it is recommended to print with a professional or contact the author)
+* no limitations on physical dimensions, from the facade of a skyscraper to a postage stamp (it is recommended [to print](print_en) with a professional or contact the author)
 * color transformations are possible (with the author's consent or by them personally)
 * the widest selection of physical materials for printing!!! (paper, metal, plastic, film...)
 * synchronous exhibitions can be held in several cities and even countries with a minimal budget, as no transportation of works or customs is required
