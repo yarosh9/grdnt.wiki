@@ -79,3 +79,9 @@ Each gradient can be published as an **NFT** and sold for **cryptocurrency**. Th
 An optional feature is [phygital &#8599;](https://opensea.io/learn/nft/what-are-phygital-nfts) sales, where a physical print or case is sold with a connected NFT token, which is a very cool option. An automatic royalty split to different crypto wallets is also an optional (and exotic) possibility.
 
 All options are discussed with a curator who represents the artist (an agent or gallerist).
+
+<img src="https://github.com/yarosh9/grdnt/blob/29377c771ac7a5488c2b14e35c9041ca93d56f85/img/g108.png" width="600">   
+
+cryptophasia in the liminal vector space    
+
+
