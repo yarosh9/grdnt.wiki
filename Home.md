@@ -13,6 +13,9 @@ Please select your language / Будь ласка, оберіть вашу мо�
 * [Українська Документація](cryptophasia_uk)
 
 ---
+* Need an art curator/dealer for project.
+* Проєкту потрібен арт-куратор/дилер!
+---
 
 **Quick Links / Швидкі посилання:**
 * [Project Repository / Репозиторій Проекту](https://github.com/yarosh9/svg-gradients_01)
