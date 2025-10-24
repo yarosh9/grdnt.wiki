@@ -11,4 +11,7 @@ A case can be framed individually or exhibited in separately designed gradients.
 
 A case or cases can be prepared for specific events or exhibitions by arrangement with a curator or organizers. In this instance, it's possible to agree on the content (narratives) and the physical dimensions of the works in advance.
 
-In practice, cases consisting of three gradients that form a person's initials (named cases) are popular as a gift option.
+In practice, cases consisting of three gradients that form a person's initials (named cases) are popular as a gift option. Below you see an ex-libris of two letters encrypted in a single gradient.  
+
+<img src="https://github.com/yarosh9/grdnt/blob/6d15b209f0198a2da6a00b3d0fcc1fa2c91c8bda/img/ktst009.png" width="300">   
+<img src="https://github.com/yarosh9/grdnt/blob/6d15b209f0198a2da6a00b3d0fcc1fa2c91c8bda/img/ktst000.jpg" width="300">   
