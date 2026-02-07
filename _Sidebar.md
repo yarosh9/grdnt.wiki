@@ -9,5 +9,5 @@
 * [Чому вектор](vector_uk) | [Why Vector](vector_en)
 * [Друк](print_uk) | [Print](print_en)
 ---
-* [Semantic-Metadata-Protocol](Semantic-Metadata-Protocol)
+* [Semantic Metadata Protocol](Semantic Metadata Protocol)
 
